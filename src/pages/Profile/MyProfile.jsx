@@ -30,10 +30,10 @@ const MyProfile = () => {
   };
 
   return (
-    <div className="space-y-[24px] bg-light-gray rounded-2xl border-2 border-[#335757] py-10">
+    <div className="space-y-[24px] bg-light-gray rounded-2xl border-2 border-[#5680C0] py-10">
       <LoaderWraperComp isError={error} isLoading={isLoading}>
 
-        <div className="p-4 px-10 flex justify-between items-center border-b-2 border-[#335757]">
+        <div className="p-4 px-10 flex justify-between items-center border-b-2 border-[#5680C0]">
           <PageHeading title="Personal Information" disbaledBackBtn={true} />
         </div>
         <div className="w-full">
@@ -50,7 +50,7 @@ const MyProfile = () => {
           <div className="w-full grid grid-cols-12 gap-x-10 px-14 py-8">
             {/* Left column: Profile image and edit button */}
             <div className="col-span-3 space-y-6">
-              <div className="min-h-[365px] flex flex-col items-center justify-center p-8 rounded-lg border border-[#335757] shadow-inner space-y-4">
+              <div className="min-h-[365px] flex flex-col items-center justify-center p-8 rounded-lg border border-[#5680C0] shadow-inner space-y-4">
                 <div className="my-3">
                   <img
                     src={
@@ -59,7 +59,7 @@ const MyProfile = () => {
                         : dashProfile
                     }
                     alt="Profile"
-                    className="h-[144px] w-[144px] rounded-full object-cover border border-[#335757]"
+                    className="h-[144px] w-[144px] rounded-full object-cover border border-[#5680C0]"
                   />
                 </div>
                 <h5 className="text-lg text-[#222222]">Profile</h5>
@@ -83,7 +83,7 @@ const MyProfile = () => {
                   <p className="text-lg  font-medium mb-1">
                     Name
                   </p>
-                  <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] flex items-center px-4">
+                  <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] flex items-center px-4">
                     {user.name}
                   </div>
                 </div>
@@ -91,7 +91,7 @@ const MyProfile = () => {
                   <p className="text-lg  font-medium mb-1">
                     Email
                   </p>
-                  <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] flex items-center px-4">
+                  <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] flex items-center px-4">
                     {user.email}
                   </div>
                 </div>
@@ -100,7 +100,7 @@ const MyProfile = () => {
                     Phone Number
                   </p>
                   <PhoneCountryInput disabled={true} phoneNumber={user.phone} />
-                  {/* <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] flex items-center px-4">
+                  {/* <div className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] flex items-center px-4">
                   {user.phone}
                 </div> */}
                 </div>

@@ -2,7 +2,7 @@ import { DatePicker } from "antd";
 
 export const mainTheme = {
   token: {
-    colorPrimary: "#335757",
+    colorPrimary: "#5680C0",
     colorInfo: "#61D0FF",
   },
   components: {
@@ -80,7 +80,7 @@ export const mainTheme = {
       colorTextHeading: "#758DFF",
       colorBgContainer: "#FFFFFF66",
       colorText: "#808080",
-      headerBg: "#335757",
+      headerBg: "#5680C0",
       headerColor: "#ffffff",
       headerBorderRadius: 0,
       borderRadius: 0,

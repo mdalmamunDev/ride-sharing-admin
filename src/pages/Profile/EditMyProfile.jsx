@@ -96,8 +96,8 @@ const EditMyProfile = () => {
   if (error) return <div>Error loading user profile</div>;
 
   return (
-    <div className="space-y-[24px] bg-light-gray rounded-2xl border-2 border-[#335757] py-10">
-      <div className="p-4 px-10 flex justify-between items-center border-b-2 border-[#335757]">
+    <div className="space-y-[24px] bg-light-gray rounded-2xl border-2 border-[#5680C0] py-10">
+      <div className="p-4 px-10 flex justify-between items-center border-b-2 border-[#5680C0]">
         <PageHeading title="Personal Information Edit" disbaledBackBtn={false} />
       </div>
       <div className="w-full">
@@ -114,7 +114,7 @@ const EditMyProfile = () => {
           }}
         >
           <div className="col-span-3 space-y-6">
-            <div className="min-h-[365px] flex flex-col items-center justify-center bg-[#f0f1f8] border border-[#335757] p-8 rounded-lg space-y-4 shadow-inner">
+            <div className="min-h-[365px] flex flex-col items-center justify-center bg-[#f0f1f8] border border-[#5680C0] p-8 rounded-lg space-y-4 shadow-inner">
               {/* Image Upload Field */}
               <label htmlFor="profileImage">
                 <div className="my-3 relative h-[144px] w-[144px] overflow-hidden">
@@ -155,14 +155,14 @@ const EditMyProfile = () => {
               name="name"
               className="text-lg text-[#1F8D84] font-medium"
             >
-              <Input size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] mt-3" />
+              <Input size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] mt-3" />
             </Form.Item>
             <Form.Item
               label="Email"
               name="email"
               className="text-lg text-[#1F8D84] font-medium"
             >
-              <Input readOnly size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] mt-3" />
+              <Input readOnly size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] mt-3" />
             </Form.Item>
             <Form.Item
               label="Phone Number"
@@ -176,7 +176,7 @@ const EditMyProfile = () => {
               name="address"
               className="text-lg text-[#222222] font-medium"
             >
-              <Input size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#335757] mt-3" />
+              <Input size="large" className="h-[56px] rounded-lg bg-[#f0f1f8] border border-[#5680C0] mt-3" />
             </Form.Item> */}
             <Form.Item className="flex justify-end pt-4">
               <Button

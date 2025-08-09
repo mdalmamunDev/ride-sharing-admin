@@ -7,7 +7,7 @@ import { usePostLoginMutation } from "../../redux/features/Auth/authApi";
 import Swal from "sweetalert2";
 import { setLogin } from "../../redux/features/Auth/authSlice";
 import { EyeTwoTone, EyeInvisibleOutlined, MailOutlined, KeyOutlined } from "@ant-design/icons";
-import bg from "../../assets/images/bg-login.png";
+import bg from "../../assets/images/bg-login.svg";
 
 const SignIn = () => {
   const navigate = useNavigate();
@@ -31,6 +31,7 @@ const SignIn = () => {
       );
       // Navigate to the intended route or homepage
       navigate(location.state ? location.state : "/");
+      navigate("/");
     } catch (error) {
       Swal.fire({
         icon: "error",
@@ -59,7 +60,7 @@ const SignIn = () => {
 
   return (
     <>
-      <div className="hidden sm:flex w-1/2 justify-center items-center border-e">
+      <div className="rounded-lg hidden sm:flex w-1/2 justify-center items-center border-e">
         <img
           src={bg}
           alt="description"
@@ -141,7 +142,7 @@ const SignIn = () => {
                 <Button
                   size="large"
                   htmlType="submit"
-                  className="w-full bg-s-2 text-white rounded-md"
+                  className="w-full bg-g text-white rounded-md"
                   loading={isLoading}
                 >
                   Sign In

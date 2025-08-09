@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { useForgotPasswordMutation } from "../../redux/features/Auth/authApi";
 import Swal from "sweetalert2";
 import { MailOutlined } from "@ant-design/icons";
-import bg from "../../assets/images/bg-forgot-pass.png";
+import bg from "../../assets/images/bg-forgot-pass.svg";
 
 const ForgotPassword = () => {
   const navigate = useNavigate();
@@ -13,9 +13,9 @@ const ForgotPassword = () => {
   const onFinish = async (values) => {
     try {
       // Execute the forgot password API call.
-      const response = await forgotPassword(values).unwrap();
+      // const response = await forgotPassword(values).unwrap();
       // Save the token from the response to session storage for resend OTP functionality.
-      sessionStorage.setItem("resend-token", response?.data?.resetPasswordToken);
+      // sessionStorage.setItem("resend-token", response?.data?.resetPasswordToken);
       navigate(`/auth/verify-email/${values.email}`);
     } catch (error) {
       Swal.fire({

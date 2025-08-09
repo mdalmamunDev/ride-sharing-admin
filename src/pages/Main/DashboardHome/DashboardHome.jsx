@@ -36,7 +36,7 @@ const DashboardHome = () => {
         </>
       ),
       icon: earningIcon,
-      gradient: "from-[#7E6330] to-[#ba894e]",
+      gradient: "from-[#8e00ff] to-[#56E1E8]",
     },
     {
       title: "App Balance",
@@ -64,7 +64,7 @@ const DashboardHome = () => {
 
   return (
     <div className="space-y-[24px]">
-      <LoaderWraperComp isError={isError} isLoading={isLoading}>
+      {/* <LoaderWraperComp isError={isError} isLoading={isLoading}> */}
         <div className="grid grid-cols-1 xl:grid-cols-5 gap-4">
           {/* Home status - show first on mobile, last on large screens */}
           <div className="col-span-2 xl:order-2 grid grid-cols-2 gap-2 text-white">
@@ -97,9 +97,8 @@ const DashboardHome = () => {
         </div>
 
 
-        <RecentPromoTable promos={recentPromos} />
         <RecentUserTable users={recentUsers} />
-      </LoaderWraperComp>
+      {/* </LoaderWraperComp> */}
     </div>
   );
 };

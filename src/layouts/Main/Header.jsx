@@ -39,7 +39,7 @@ const Header = () => {
   }, [loacatin.pathname]);
 
   return (
-    <div className="w-full h-[88px] flex justify-between items-center rounded-md py-[16px] px-[32px] bg-gradient-to-t from-[#7E6330] to-[#ba894e] text-white shadow-sm relative">
+    <div className="w-full h-[88px] flex justify-between items-center rounded-md py-[16px] px-[32px] bg-g text-white shadow-sm relative">
       <div className="text-start space-y-0.5">
         <p className="text-[24px] font-medium">
           Welcome {user?.name || "to Roam !!!"}

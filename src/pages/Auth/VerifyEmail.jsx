@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import OTPInput from "react-otp-input";
 import Swal from "sweetalert2";
-import bg from "../../assets/images/bg-verify-email.png";
+import bg from "../../assets/images/bg-verify-email.svg";
 import {
   useVerifyEmailMutation,
   useLazyResendOTPQuery,
@@ -84,17 +84,17 @@ const VerifyEmail = () => {
   // Submit OTP
   const onFinish = async () => {
     try {
-      if (isNaN(otp) || otp.length < 6) {
-        throw new Error("Please enter a valid 6-digit OTP!");
-      }
+      // if (isNaN(otp) || otp.length < 6) {
+      //   throw new Error("Please enter a valid 6-digit OTP!");
+      // }
 
-      const token = sessionStorage.getItem("resend-token");
-      const response = await verifyEmail({ id, otp, token }).unwrap();
+      // const token = sessionStorage.getItem("resend-token");
+      // const response = await verifyEmail({ id, otp, token }).unwrap();
 
-      sessionStorage.setItem(
-        "verify-token",
-        JSON.stringify({ token: response?.data, email: id })
-      );
+      // sessionStorage.setItem(
+      //   "verify-token",
+      //   JSON.stringify({ token: response?.data, email: id })
+      // );
 
       navigate(`/auth/reset-password`);
     } catch (error) {
@@ -140,13 +140,13 @@ const VerifyEmail = () => {
                     width: "50px",
                     margin: "0 10px",
                     borderRadius: "15px",          // Circular shape
-                    border: "2px solid #5D9E9E",  // Blue border
+                    border: "2px solid #f59effff",  // Blue border
                     boxShadow: "0 4px 10px rgb(93 158 158 / 0.5)", // Blue glow shadow
                     fontSize: "30px",
                     textAlign: "center",
                     outline: "none",
                     backgroundColor: "white",
-                    color: "#5D9E9E",
+                    color: "#d44af0ff",
                   }}
                   renderSeparator={<span> </span>}
                   renderInput={(props) => <input {...props} />}

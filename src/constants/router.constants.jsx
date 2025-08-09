@@ -97,12 +97,12 @@ export const dashboardItems = [
     icon: FaDollarSign,
     element: <TowTypes />,
   },
-  {
-    name: "Promo Codes",
-    path: "promo-codes",
-    icon: FaTags,
-    element: <Promos />,
-  },
+  // {
+  //   name: "Promo Codes",
+  //   path: "promo-codes",
+  //   icon: FaTags,
+  //   element: <Promos />,
+  // },
   {
     name: "Reports",
     path: "service",

@@ -50,8 +50,8 @@ const EarningsChart = ({ earningChart, selectedYear, selectedMonth, setSelectedY
         <BarChart data={earningChart} width={600} height={300}>
           <defs>
             <linearGradient id="barGradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#ba894e" />
-              <stop offset="100%" stopColor="#7E6330" />
+              <stop offset="0%" stopColor="#56E1E8" />
+              <stop offset="100%" stopColor="#8e00ff" />
             </linearGradient>
           </defs>
 

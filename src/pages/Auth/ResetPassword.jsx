@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import { useResetPasswordMutation } from "../../redux/features/Auth/authApi";
 import Swal from "sweetalert2";
 import { EyeTwoTone, EyeInvisibleOutlined, KeyOutlined } from "@ant-design/icons";
-import bg from "../../assets/images/bg-reset-pass.png";
+import bg from "../../assets/images/bg-reset-pass.svg";
 
 const ResetPassword = () => {
   const navigate = useNavigate();
@@ -16,13 +16,13 @@ const ResetPassword = () => {
       // const { token, email } = JSON.parse(
       //   sessionStorage.getItem("resend-token")
       // );
-      const token = sessionStorage.getItem("resend-token")
+      // const token = sessionStorage.getItem("resend-token")
       // Call the API endpoint "/auth/reset-password"
-      await resetPassword({
-        // id: email,
-        token,
-        data: values,
-      }).unwrap();
+      // await resetPassword({
+      //   // id: email,
+      //   token,
+      //   data: values,
+      // }).unwrap();
 
       Swal.fire({
         icon: "success",
@@ -31,7 +31,7 @@ const ResetPassword = () => {
         timer: 1000,
       });
 
-      sessionStorage.removeItem("verify-token");
+      // sessionStorage.removeItem("verify-token");
       navigate("/auth");
     } catch (error) {
       Swal.fire({

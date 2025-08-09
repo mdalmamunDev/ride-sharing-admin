@@ -35,9 +35,9 @@ const Sidebar = () => {
   // }, [location.pathname]);
   return (
     <div className="fixed top-0 left-0 w-[280px] min-h-screen h-full p-4 pe-0">
-      <div className="h-full flex flex-col justify-between bg-2 rounded-md border drop-shadow pt-[1px]">
+      <div className="h-full flex flex-col justify-between bg-g rounded-md border drop-shadow pt-[1px]">
         <div className="">
-          <div className="w-full flex justify-center items-center py-5">
+          <div className="w-full flex justify-center items-center pt-10">
             <img src={logo} alt="" />
           </div>
           <ul className="max-h-[650px] overflow-y-auto space-y-1 xl:space-y-2 hide-scrollbar">
