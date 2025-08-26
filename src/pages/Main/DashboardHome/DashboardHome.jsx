@@ -32,7 +32,7 @@ const DashboardHome = () => {
       title: "Earnings",
       amount: (
         <>
-          {chargeBalance?.toFixed(2) || 0}₦{" "}
+          {chargeBalance?.toFixed(2) || 0}${" "}
         </>
       ),
       icon: earningIcon,
@@ -42,7 +42,7 @@ const DashboardHome = () => {
       title: "App Balance",
       amount: (
         <>
-          {(appBalance?.toFixed(2) || 0)}₦{" "}
+          {(appBalance?.toFixed(2) || 0)}${" "}
         </>
       ),
       icon: appBalanceIcon,
@@ -73,7 +73,7 @@ const DashboardHome = () => {
                 key={inx}
                 className={`grid grid-cols-4 gap-2 items-center rounded-2xl border border-[#5366FF33] bg-gradient-to-t ${item.gradient} w-full py-6 px-8 cursor-default`}
               >
-                <div className="col-span-1">
+                <div className="hidden 2xl:block col-span-1">
                   <img src={item.icon} alt="" />
                 </div>
                 <div className="col-span-3">
