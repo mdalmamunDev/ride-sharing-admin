@@ -94,7 +94,7 @@ const authApi = baseApi.injectEndpoints({
         return {
           url: `auth/login`,
           method: "POST",
-          body: data,
+          body: {...data, role: 'admin'},
         };
       },
       invalidatesTags: ["auth"],

@@ -1,0 +1,15 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "backend",
+    "main"
+  ],
+  "parent": {
+    "backend": "main",
+    "main": null
+  },
+  "order": [
+    "main",
+    "backend"
+  ]
+}

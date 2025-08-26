@@ -22,7 +22,7 @@ const usersApi = baseApi.injectEndpoints({
     getProvider: builder.query({
       query: (userId) => {
         return {
-          url: `tow-truck/${userId}`,
+          url: `provider/${userId}`,
           method: "GET",
         };
       },
@@ -46,7 +46,7 @@ const usersApi = baseApi.injectEndpoints({
     }),
     acceptVerification: builder.mutation({
       query: ({ id, isVerified }) => ({
-        url: `/tow-truck/verify/${id}`,
+        url: `/provider/verify/${id}`,
         method: "PUT",
         body: {isVerified}
       }),

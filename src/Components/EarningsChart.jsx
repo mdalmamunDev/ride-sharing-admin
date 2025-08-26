@@ -47,7 +47,7 @@ const EarningsChart = ({ earningChart, selectedYear, selectedMonth, setSelectedY
       </div>
 
       <ResponsiveContainer width="100%" height={200}>
-        <BarChart data={earningChart2} width={600} height={300}>
+        <BarChart data={earningChart} width={600} height={300}>
           <defs>
             <linearGradient id="barGradient" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#56E1E8" />
